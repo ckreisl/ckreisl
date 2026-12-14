@@ -1,5 +1,5 @@
 ## Hi there 👋
-I'm a software developer and tech enthusiast 🧑🏽‍💻 from the southern part of Germany with a passion for CI/CD 🚀, Automation 🤖 and Cloud/Infrastructure technologies. Some people call it DevOps.
+I'm a software developer and AI enthusiast 🧑🏽‍💻 from the southern part of Germany with a passion for CI/CD 🚀, old human style written automation and agent swarm orchestration 🤖 with interests in Cloud technologies.
 
 
 ### 💻 Languages
@@ -16,8 +16,11 @@ with:
 
 
 ### 🚀 CI/CD Background
-![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+
+* Jenkins
+* GitHub Actions
+* GitLab CI/CD
+* Azure DevOps Pipelines
 
 
 ### <img src="./images/codevember.png" width="20" alt="Codevember e.V."> Codevember e.V.
@@ -31,18 +34,12 @@ Check out: [codevember.org](https://www.codevember.org)
 
 
 ### 🔭 I'm currently working on ...
+
+Created before the AI era and later on polished and improved with AI:
+
 * Small project about time: [time.ckreisl.me](https://time.ckreisl.me/)
 * Telegram bot [@CS2PostsBot](https://t.me/CS2PostsBot) or [cs2postsbot.ckreisl.me](https://cs2postsbot.ckreisl.me/)
-* Telegram bot with Django backend
 
 
 ### 🌱 I’m currently learning ...
-* Azure Pipelines & Infrastructure
-* Python Django
-* React
-
-
-### 📚 I'm currently reading ...
-* [O'Reilly: Architecture Patterns with Python](https://www.oreilly.com/library/view/architecture-patterns-with/9781492052197/)
-* [Robert C. Martin: Clean Architecture](https://www.amazon.de/-/en/Robert-C-Martin/dp/0134494164) (done)
-* [Robert C. Martin: Clean Code](https://www.amazon.de/-/en/Robert-Martin/dp/0132350882) (done)
+* LLM Agent swarm orchestration
