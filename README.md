@@ -39,6 +39,7 @@ Created before the AI era and later on polished and improved with AI:
 
 * Small project about time: [time.ckreisl.me](https://time.ckreisl.me/)
 * Telegram bot [@CS2PostsBot](https://t.me/CS2PostsBot) or [cs2postsbot.ckreisl.me](https://cs2postsbot.ckreisl.me/)
+* AI "vibecoded" games to test models: [games.ckreisl.me](https://games.ckreisl.me/)
 
 
 ### 🌱 I’m currently learning ...
